@@ -1,0 +1,45 @@
+/* Generated from the design tokens. Do not edit by hand. */
+:root {
+  --bg: #f4f3f1;
+  --surface: #ffffff;
+  --surface-sunken: #eae7e3;
+  --border: #d8d4ce;
+  --border-input: #79736b;
+  --text: #16130f;
+  --text-muted: #544e47;
+  --accent: #9a4517;
+  --on-accent: #ffffff;
+  --danger: #b1123d;
+  --on-danger: #ffffff;
+  --danger-tint: #fce8ee;
+  --warning: #735a00;
+  --warning-tint: #fff6d6;
+  --success: #17734a;
+  --conduit: #3a3f47;
+  --mark: #9a4517;
+  --cut: #b1123d;
+  --focus: #9a4517;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e0d0c;
+    --surface: #1a1816;
+    --surface-sunken: #121110;
+    --border: #33302c;
+    --border-input: #7f7870;
+    --text: #f5f2ee;
+    --text-muted: #aea79f;
+    --accent: #f2a36f;
+    --on-accent: #1f0d03;
+    --danger: #ff7f9a;
+    --on-danger: #1c0309;
+    --danger-tint: #3a1220;
+    --warning: #e6c34a;
+    --warning-tint: #2e2608;
+    --success: #45d195;
+    --conduit: #c9ccd1;
+    --mark: #f2a36f;
+    --cut: #ff7f9a;
+    --focus: #f2a36f;
+  }
+}
